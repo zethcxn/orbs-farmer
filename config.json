@@ -1,0 +1,13 @@
+{
+  "token": "",
+  "pollIntervalMs": 8000,
+  "rpcUpdateMs": 15000,
+  "autoClaim": true,
+  "logLevel": "info",
+  "questIds": [],
+  "saveToken": true,
+  "humanMode": true,
+  "captchaAttempt": true,
+  "termuxNotify": true,
+  "gameOverride": { "enabled": false, "name": "ZethOrbsFarmer", "applicationId": "0" }
+}
