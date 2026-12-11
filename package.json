@@ -1,0 +1,16 @@
+{
+  "name": "zethorbsfarmer",
+  "version": "3.0.0",
+  "description": "Zeth Sunar",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": { "start": "node src/index.js" },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "chalk": "^4.1.2",
+    "discord-rpc": "^4.0.1",
+    "ora": "^5.4.1",
+    "tesseract.js": "^5.1.0"
+  },
+  "engines": { "node": ">=18.0.0" }
+}
